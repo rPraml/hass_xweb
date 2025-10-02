@@ -201,6 +201,7 @@ class XWebApi():
         self._handle = ""
         self._expires = 0
         self._devices = {}
+        self._counter = 0;
         self._lock = threading.RLock()
         _LOGGER.info(f"XWebApi initialized for host {self._host} user {self._user}")
 
@@ -311,7 +312,7 @@ class XWebApi():
         keys = ",".join(devices.keys())
         response = await self._get_response(f"register?uids={keys}")
         self._handle = response["register"]["@handle"]
-        _LOGGER.info(f"Registed {self._devices.__len__} devices. Handle {self._handle}")
+        _LOGGER.info(f"Registed {self._devices.__len__()} devices. Handle {self._handle}")
         return self._handle
     
     
@@ -347,6 +348,10 @@ class XWebApi():
 
     async def update_states(self):
         with self._lock:
+            self._counter += 1
+            if self._counter > 1000:
+                self._counter = 0
+                self._handle = "" # renew handle every 1000 calls
             try:
                 response = await self._get_response(f"update/{await self._get_status_handle()}?min=1000&max=2000")
                 if "obj" in response:
