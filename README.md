@@ -20,3 +20,17 @@ x_web:
   user: "admin"
   password: "<your_controller_password>"
 ```
+
+## How this works
+
+We use the API from the XWeb UI by getting a session and reading the configuration page.
+
+Then we use long-polling for instant status updates.
+
+See [dumps](dumps) direcotry for a dump of the UI and how the protocol works.
+
+## Known issues
+
+- currently only light, heaters, blinds and some sensors are supported
+- due long polling, this plugn may delay restarts
+- it is my first plugin (also my first python project), so there might be the one or other bug
