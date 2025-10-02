@@ -1,0 +1,97 @@
+
+/*
+* sidebar, content container
+*/
+.layout-list #toolbar #sidebar-edit-button {
+	display:none;
+}
+
+.layout-list #content {
+	background-color:inherit !important;
+}
+
+.layout-list #content-scroller {
+	background-image:none !important;
+}
+
+/*
+* node
+*/
+
+.layout-list .node {
+	position:relative;
+	width: 100%;
+	padding:5px 0 5px 0;
+	-moz-border-radius: 0px;
+    -webkit-border-radius: 0px;
+    -khtml-border-radius: 0px;
+    border-radius: 0px;
+	background-color:transparent;
+	border-left: 1px solid;
+	border-top: 1px solid;
+	border-right: 1px solid;
+	border-bottom: 1px solid;
+	border-left-color: rgba(255,255,255,0.1);
+	border-top-color: rgba(255,255,255,0.1);
+	border-bottom-color:rgba(0,0,0,0.8);
+	border-right-color:rgba(0,0,0,0.8);
+}
+
+.layout-list .node.fullscreen {
+	-moz-box-shadow: none;
+	-webkit-box-shadow: none;
+	box-shadow: none;
+	background-color: rgba(0,0,0,0.2);
+}
+
+.layout-list .node-header,
+.layout-list .node-footer {
+	right:0px;
+	text-align: left;
+}
+.layout-list .node-header {
+	font-size: 14px;
+	height:18px;
+	line-height:18px;
+	margin-top:2px;
+}
+.layout-list .node-content {
+	float: right;
+	margin-right:10px;
+	padding: 20px 0 20px 0;
+}
+.layout-list .popup-content {
+	padding-top:20px;
+}
+.layout-list .node-state {
+	text-align:left;
+	padding: 0 10px 0 10px;
+}
+	
+.layout-list .node .description {
+	
+}
+
+.layout-list .node .content {
+}
+
+.layout-list.fullscreen-mode #content {
+	/*overflow: auto !important;*/
+}
+
+.layout-list .popup-button {
+	left:0;
+	top:0;
+	right:260px;
+	width:auto;
+	height:100%;
+}
+
+.layout-list .popup-button .icon {
+	margin: 30px 0 0 10px;
+}
+
+.layout-list .scheduler .item {
+	width: auto;
+}
+

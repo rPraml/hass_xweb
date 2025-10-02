@@ -1,0 +1,126 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+       "http://www.w3.org/TR/html4/loose.dtd"
+>
+<html>
+<head>
+<title>x.web</title>
+</head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width; initial-scale=1; maximum-scale=2; minimum-scale=0.5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no" />
+
+
+<link rel="stylesheet" type="text/css" href="css/jquery-ui.css">
+<link rel="stylesheet" type="text/css" href="css/jquery.contextMenu.css">
+<link rel="stylesheet" type="text/css" href="css/x.web.css">
+<link rel="stylesheet" type="text/css" href="css/x.web.list-layout.css">
+<link rel="stylesheet" type="text/css" href="css/x.web.retina.css">
+ 
+<link rel="stylesheet" type="text/css" href="theme/x.web.theme.css">
+
+<link rel="stylesheet" type="text/css" href="css/extender.css">
+
+<!-- <script type="text/javascript" src="js/jquery-2.0.3.min.js"></script> -->
+<script type="text/javascript" src="js/jquery-3.1.1.min.js"></script>
+<script type="text/javascript" src="js/jquery-ui-1.10.3.custom.js"></script>
+<script type="text/javascript" src="js/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript" src="js/jquery.ba-hashchange.js"></script>
+<script type="text/javascript" src="js/queryParameter.js"></script>
+<script type="text/javascript" src="js/jstorage.js"></script>
+<script type="text/javascript" src="js/jquery.klass-0.1a.min.js"></script>
+<script type="text/javascript" src="js/jquery.contextMenu.js"></script>
+<script type="text/javascript" src="js/iscroll.js"></script>
+<script type="text/javascript" src="js/jquery.xml2json.js"></script>
+<script type="text/javascript" src="js/md5.js"></script>
+<script type="text/javascript" src="js/log.js"></script>
+
+<script type="text/javascript" src="js/jsLocale.js"></script>
+<script type="text/javascript" src="js/nodes.js"></script>
+<script type="text/javascript" src="js/nxi.js"></script>
+<script type="text/javascript" src="js/x.web.js"></script>
+<script type="text/javascript" src="js/app.js"></script>
+<script type="text/javascript" src="js/extender.js"></script>
+<script type="text/javascript" src="js/jquery.finger.js"></script>
+
+
+<body>
+	<div id="x-web">
+		<div id="sidebar">
+			<div id="pages-container">
+				<div id="content-scroller">
+					<div id="pages"></div>
+				</div>
+			</div>
+			<div id="sidebar-top">
+				<div id="logo"></div>
+			</div>
+			
+			<div id="sidebar-bottom">
+				<span id="message-pot"></span>
+				<span id="logout-button"></span>
+				<span id="edit-button"></span>
+			</div>
+						
+		</div>
+		<div id="toolbar">
+			<div id="toolbar-background"></div>
+			<div id="toolbar-content">
+				<div id="sidebar-button"></div>
+				<div id="title"></div>
+				<div id="sidebar-edit-button"></div>
+			</div>
+		</div>
+		<div id="content">
+			<div id="content-scroller" class="content-scroller-setwidth">
+				<div id="sidebar-opened-overlay"></div>
+				<div id="content-overlay"></div>
+				<div id="header"></div>
+				<div id="nodes"></div>
+			</div>
+			<div id="webpagecontainer"></div>
+			<div id="page-password">
+				<div id="page-password-inner">
+					<input type="text" id="pw-default-text" value="Password" size="8" />
+					<input type="password" id="pw" size="8" />
+					<span class="button page-password-button"><span class="button-inner"></span></span>
+				</div>
+			</div>
+		</div>
+		<div id="x-web-overlay"></div>
+	</div>
+	
+	<div id="login">
+		<div align="center">
+			<div class="login-logo"><span id="login-logo"></span></div>
+			<iframe name="fake_login_iframe" src="about:blank" style="width:1px; height:1px; display:none;"></iframe>
+			<form id="login-form" target="fake_login_iframe" action="about:blank" method="get">
+				<table>
+					<tr>
+						<td class="label" id="title-username">Username:</td>
+						<td><input type="text" id="username" value="" size="15" placeholder="Username"/></td>
+					</tr>
+					<tr>
+						<td class="label" id="title-password">Password:</td>
+						<td><input type="password" id="password" value="" size="15" placeholder="Password"/></td>
+					</tr>
+					<tr>
+						<td colspan="2">
+							<div id="message"></div>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2">
+							<div>
+								<div id="login-submit" class="button"><span class="button-inner">Login</span></div>
+					  		</div>
+						</td>
+					</tr>
+				</table>
+			</form>
+		</div>
+	</div>
+	
+</body>
+</html>

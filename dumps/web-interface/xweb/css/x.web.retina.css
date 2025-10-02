@@ -1,0 +1,184 @@
+
+/*
+* sidebar, content container
+*/
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+
+	#logo,
+	#login-logo {
+		background-image:url('../../brand/logo@2x.png');
+		background-size: 100%;
+	}
+	
+	#toolbar #sidebar-button {
+		background-image:url('../theme/images/sidebar/icon_sidebar_menu@2x.png');
+		background-size: 50px 50px;
+	}
+
+	#toolbar #sidebar-edit-button {
+		background-image:url('../theme/images/sidebar/icon_sidebar_pin@2x.png');
+		background-size: 50px 50px;
+	}
+
+	.arrange-mode #toolbar #sidebar-edit-button {
+		background-image:url('../theme/images/sidebar/icon_sidebar_pin_ok@2x.png');
+		background-size: 50px 50px;
+	}
+
+	.popup-button .icon,
+	.node .button-container .button-inner,
+	.node.v8tech-sequences .button-container .button,
+	.node .button-container .button.motorized-open,
+	.node .button-container .button.motorized-close,
+	.node .button-container .button.motorized-up,
+	.node .button-container .button.motorized-down,
+	.status-AUTO-ON .node-state span.state-auto-on,
+	.status-MANUAL-OFF .node-state span.state-manual-off,
+	.status-WINDALARM-ON .node-state span.state-windalarm-on,
+	.status-RAINALARM-ON .node-state span.state-rainalarm-on,
+	.status-POWER-ON .switch label span.on,
+	.switch span.off,
+	.slider-container .left, 
+	.slider-container .right,
+	.ui-slider-handle,
+	.repeater .ui-slider-handle,
+	.repeater-container .right-icon,
+	.repeater-container .center-icon,
+	.number-block .button-back, 
+	.node.digital-sensor .digital-state,
+	.node.temp-sensor .content .value,
+	.v8tech-heatinglogic .value-container,
+	.heating-mode-button,
+	.v8tech-nodes-hsv2rgb .value-container,
+	.scheduler .value,
+	.scheduler .item .icon,
+	.message-node .icon,
+	#page-password .button .button-inner,
+	.message-popup.message .button-inner, 
+	.message-node .button-inner,
+	.message .header .icon,
+	.message-pot .message .content .acknowledge,
+	.number-block .button-back, 
+	.number-block .button-enter {
+		background-image:url('../theme/images/dashboard-icon@2x.png');
+		background-size: 660px 360px;
+	}
+
+	#edit-button {
+		background-image:url('../theme/images/sidebar/icon_sidebar_pin@2x.png');
+		background-size:100%;
+	}
+	.arrange-mode #edit-button {
+		background-image:url('../theme/images/sidebar/icon_sidebar_pin_ok@2x.png');
+		background-size:100%;
+	}
+
+	#logout-button {
+		background-image:url('../theme/images/sidebar/icon_logout@2x.png');
+		background-size:100%;
+	}
+	.arrange-mode .node.ui-draggable .node-footer {
+		background: url('../theme/images/grip-bottom@2x.png') no-repeat center bottom;
+		background-size: 20px 20px;
+	}
+	
+	#message-pot {
+		background-image:url('../theme/images/sidebar/icon_messages@2x.png');
+		background-size:50px 50px;
+	}
+
+	/*
+	* page
+	*/
+	.sidebar-opened .page {
+		background-image:url('../theme/images/sidebar/sidebar_background@2x.png'); 
+		background-size:300px 70px;
+	}
+	#message-pot.need-acknowledge {
+		background-image:url('../theme/images/sidebar/icon_messages_new@2x.png');
+		background-size:50px 50px;
+	}
+	.page.page-home span.icon {
+		background-image:url('../theme/images/sidebar/1002@2x.png');
+	}
+	.page.page-home span.icon-bg {
+		background-image:url('../theme/images/sidebar/sidebar_direction_bottom@2x.png');
+		background-size:50px 70px;
+	}
+	.page.page-back span.icon {
+		background-image:url('../theme/images/sidebar/icon_back@2x.png');
+	}
+	.page.page-active span.icon-bg {
+		background-image:url('../theme/images/sidebar/sidebar_direction_top_bottom@2x.png');
+		background-size:50px 70px;
+	}
+
+	/* motorized Screen */
+	.v8tech-actuators-motorized-Screen .motorized-pos {
+		background-image:url('../theme/images/animation/animation-screen-bg@2x.png');
+		background-size: 50px 55px;
+	}
+	.v8tech-actuators-motorized-Screen .motorized-pos-inner {
+		background-image:url('../theme/images/animation/animation-screen-layer@2x.png');
+		background-size: 50px 50px;
+	}
+
+	/* motorized Blind */
+	.v8tech-actuators-motorized-Blind .motorized-pos {
+		background-image:url('../theme/images/animation/animation-blinds-bg@2x.png');
+		background-size: 50px 55px;
+	}
+	.v8tech-actuators-motorized-Blind .motorized-pos-inner {
+		background-image:url('../theme/images/animation/animation-blinds-layer@2x.png');
+		background-size: 50px 50px;
+	}
+
+	/* motorized SunBlind */
+	.v8tech-actuators-motorized-SunBlind .motorized-pos {
+		background-image:url('../theme/images/animation/animation-sunblind-bg@2x.png');
+		background-size: 50px 55px;
+	}
+	.v8tech-actuators-motorized-SunBlind .motorized-pos-inner {
+		background-image:url('../theme/images/animation/animation-sunblind-layer@2x.png');
+		background-size: 50px 50px;
+	}
+
+	/* motorized Shutter */
+	.v8tech-actuators-motorized-Shutter .motorized-pos {
+		background-image:url('../theme/images/animation/animation-shutter-bg@2x.png');
+		background-size: 50px 55px;
+	}
+	.v8tech-actuators-motorized-Shutter .motorized-pos-inner {
+		background-image:url('../theme/images/animation/animation-shutter-layer@2x.png');
+		background-size: 50px 50px;
+	}
+
+	/* motorized Window */
+	.v8tech-actuators-motorized-Window .motorized-pos {
+		background-image:url('../theme/images/animation/animation-window-bg@2x.png');
+		background-size: 50px 55px;
+	}
+	.v8tech-actuators-motorized-Window .motorized-pos-inner .motorized-pos-inner-left {
+		background-image:url('../theme/images/animation/animation-window-layer-left@2x.png');
+		background-size: 25px 50px;
+	}
+	.v8tech-actuators-motorized-Window .motorized-pos-inner .motorized-pos-inner-right {
+		background-image:url('../theme/images/animation/animation-window-layer-right@2x.png');
+		background-size: 25px 50px;
+	}
+
+	/* motorized Curtain */
+	.v8tech-actuators-motorized-Curtain .motorized-pos {
+		background-image:url('../theme/images/animation/animation-curtain-bg@2x.png');
+		background-size: 50px 55px;
+	}
+	.v8tech-actuators-motorized-Curtain .motorized-pos-inner .motorized-pos-inner-left {
+		background-image:url('../theme/images/animation/animation-curtain-layer-left@2x.png');
+		background-size: 25px 50px;
+	}
+	.v8tech-actuators-motorized-Curtain .motorized-pos-inner .motorized-pos-inner-right {
+		background-image:url('../theme/images/animation/animation-curtain-layer-right@2x.png');
+		background-size: 25px 50px;
+	}
+
+}

@@ -1,0 +1,41 @@
+.slider-container.universal .left, .slider-container.universal .right {
+	background-size: 660px 360px;
+	background-image: url("../theme/images/dashboard-icon.png")
+}
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+	.slider-container.universal .left, .slider-container.universal .right {
+		background-image: url("../theme/images/dashboard-icon@2x.png")
+	}
+}
+
+.slider-container.universal .right {
+	background-position: -436px -300px;
+}
+
+.slider-container.universal .left {
+	background-position: -496px -300px;
+}
+
+
+.at-anext-gc-nodes-textdisplay {
+	height: 10px;
+	width: 60px;
+}
+.at-anext-gc-nodes-textdisplay.doublewidth {
+	width: 180px;
+}
+
+.at-anext-gc-nodes-textdisplay .node-header {
+	top: 3px;
+	height: 50px;
+	line-height: 16px;
+}
+
+.layout-list .at-anext-gc-nodes-textdisplay {
+	height: 54px;
+	width: 100%;
+}
+.layout-list .at-anext-gc-nodes-textdisplay .node-header {
+	height: 54px;
+}

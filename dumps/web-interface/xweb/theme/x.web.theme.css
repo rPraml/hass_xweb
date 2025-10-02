@@ -1,0 +1,319 @@
+/*
+* x-web
+*/
+body,
+#x-web {
+	background-color: #202125;
+}
+
+/*
+* login
+*/ 
+#login {
+	color:#f6f6f6;
+	background-color:#202125;
+}
+#login #message {
+	color:#961111;
+}
+
+/*
+* sidebar, content container
+*/ 
+#sidebar {
+	background-color:#1b1c1e;
+	color:#767778;
+}
+
+#content {
+	background-color:inherit;
+	color:#f1f1f1;
+}
+
+#content-overlay,
+#x-web-overlay {
+	background: rgba(0, 0, 0, 0.6); 
+}
+
+#toolbar-content, #toolbar {
+	color:#f6f6f6;
+}
+
+#toolbar #toolbar-content {
+	background-color:rgba(27, 28, 30, 0.4);
+	background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwMDAwMCIgc3RvcC1vcGFjaXR5PSIwLjY1Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjgyJSIgc3RvcC1jb2xvcj0iIzAwMDAwMCIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMDAwMDAiIHN0b3Atb3BhY2l0eT0iMCIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNncmFkLXVjZ2ctZ2VuZXJhdGVkKSIgLz4KPC9zdmc+);
+	background: -webkit-gradient( linear, left top, left bottom, from(rgba(0,0,0, 0.8)), to(rgba(0,0,0, 0.0)));
+	background: -ms-linear-gradient(rgba(27, 28, 30, 0.8) 1%, rgba(27, 28, 30, 0) 90%) repeat scroll 0 0 transparent;
+	background: linear-gradient(rgba(27, 28, 30, 0.8) 1%, rgba(27, 28, 30, 0) 90%) repeat scroll 0 0 transparent;
+}
+
+/* iscroll */
+.scrollbar-sidebarV, 
+.scrollbar-contentV, 
+.scrollbar-sidebarH, 
+.scrollbar-contentH {
+	background-color:rgba(255,255,255,0.1);
+}
+.scrollbar-sidebarV.dark, 
+.scrollbar-contentV.dark, 
+.scrollbar-sidebarH.dark, 
+.scrollbar-contentH.dark {
+	background-color:rgba(0,0,0,0.4);
+}
+.scrollbar-sidebarV > div, 
+.scrollbar-contentV > div, 
+.scrollbar-sidebarH > div, 
+.scrollbar-contentH > div {
+	background-color:rgba(0,0,0,0.7);
+	
+}
+.scrollbar-sidebarV.dark > div, 
+.scrollbar-contentV.dark > div, 
+.scrollbar-sidebarH.dark > div, 
+.scrollbar-contentH.dark > div {
+	background-color:rgba(0,0,0,0.7);
+	
+}
+.scrollbar-sidebarV > div, 
+.scrollbar-sidebarH > div {
+	background-color:rgba(255,255,255,0.4);
+}
+.scrollbar-sidebarV.dard > div, 
+.scrollbar-sidebarH.dark > div {
+	background-color:rgba(0,0,0,0.9);
+}
+
+
+/* page */
+.page.active {
+	color:#f6f6f6;
+}
+
+#page-password .button,
+#login .button {
+	background-color:#202125;
+	border-color:rgba(255, 255, 255, 0.3);
+}
+#login .button {
+	background-color:#5e5c61
+}
+
+#page-password .button.active,
+#login .button.active {
+	background-color:#000;
+	border-color:#000;
+}
+
+
+/* node */
+.node { 
+	background: rgba(0, 0, 0, 0.5);
+}
+
+.button-container {
+	background: #000; 
+	border-bottom:1px solid;
+	border-color:rgba(255, 255, 255, 0.3);
+}
+
+.button-container .button {
+	background-color:#202125;
+	border-color:rgba(255, 255, 255, 0.3);
+}
+
+.button-container .button.active {
+	background-color:#000;
+	border-color:#000;
+}
+
+.node.fullscreen {
+	display:block;
+	-moz-box-shadow:    0px 0px 400px rgba(255, 255, 255, 0.5);
+  	-webkit-box-shadow: 0px 0px 400px rgba(255, 255, 255, 0.5);
+	box-shadow:         0px 0px 400px rgba(255, 255, 255, 0.5);
+}
+
+
+/* switch widget */
+.switch {
+	color: #333;
+	background-color: #e1e1e1;
+	text-shadow: white 0px 1px 0px;
+	-moz-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.5) inset, 0 -1px 0px rgba(255, 255, 255, 0.4) inset;
+    -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.5) inset, 0 -1px 0px rgba(255, 255, 255, 0.4) inset;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.5) inset, 0 -1px 0px rgba(255, 255, 255, 0.4) inset;
+}
+.status-POWER-ON .switch {
+	color: #333;
+	background-color: #50ba16;
+}
+
+.switch span.toggle, .ui-slider-handle, .slider-container .left, .slider-container .right {
+	background-color: #202125;
+  	-moz-box-shadow: rgba(160,160,160,0.7) 0px 1px 0px inset, #222 0 0 3px;
+  	-webkit-box-shadow: rgba(160,160,160,0.7) 0px 1px 0px inset, #222 0 0 3px;
+  	box-shadow: rgba(160,160,160,0.7) 0px 1px 0px inset, #222 0 0 3px;
+}
+.slider-container .left.active, .slider-container .right.active {
+	background-color: #000;
+}
+.switch span.off {
+	color: #666;
+	text-shadow: white 0px 1px 0px;
+}
+
+/* Light widget */
+.v8tech-actuators-lights-Light.status-POWER-ON .switch {
+	background-color: #e9dd21;
+}
+
+/* slider widget */
+.slider-container {
+	background-color: #f6f6f6;
+}
+.slider-container .line {
+	background-color: #000;
+}
+.slider {
+	background-color: transparent;
+}
+.ui-slider-range-min {
+	background-color:transparent;
+}
+
+/* dimlight */
+.slider-container .background {
+	background-color: #e9dd21;
+}
+
+/* heating logic */
+.heatinglogic-minus {
+	background-color: #000;
+}
+.heatinglogic-plus {
+	background-color: #000;
+}
+.heating-mode-button-container {
+	background-color:#000;
+	border-color:rgba(255, 255, 255, 0.3);
+}
+.heating-mode-button.active {
+	background-color:#202125;
+	border-color:rgba(255, 255, 255, 0.3);
+}
+
+/* Sequences */
+.node.v8tech-sequences .position {
+	border-color:#f6f6f6;
+}
+.node.v8tech-sequences .position-inner {
+	background-color:#f6f6f6;
+}
+
+/* motorized Widget */
+
+.node .button-container .button {
+	background-color:#202125;
+	border-color:rgba(255, 255, 255, 0.3);
+}
+.node .button-container .button.active {
+	background-color:#000;
+	border-color:#000;
+}
+
+.node.status-STATUS_UP-ON .button-container .motorized-up, 
+.node.status-STATUS_DOWN-ON .button-container .motorized-down,
+.node.status-STATUS_OPEN-ON .button-container .motorized-open, 
+.node.status-STATUS_CLOSE-ON .button-container .motorized-close {
+	background-color:#000;
+	border-color:#000;
+}
+.blade {
+	background-color: #f6f6f6;
+}
+
+/* repeater node */
+.repeater-container {
+	background-color:rgba(0, 0, 0, 0.5);
+	border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* analog actuator */
+.analog-actuator .content .value {
+	background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* number block */
+.number-block { 
+	background-color: #000;
+}
+.number-block .button {
+	background-color: #202125;
+	border-color: rgba(255, 255, 255, 0.3);
+}
+.number-block .button.active {
+	background-color:#000;
+	border-color:#000;
+}
+.number-block .button-back, .number-block .button-clear {
+	background-color: #961111;
+}
+
+/* SchedulerNode */
+.scheduler .value {
+	border-color:#f6f6f6;
+	background-color:rgba(0, 0, 0, 0.5);
+}
+
+/* message pot */
+.message-popup { 
+	background: rgba(0, 0, 0, 0.5);
+}
+.message-popup.message .content {
+	background-color: #f6f6f6;
+	color:#000;
+}
+
+
+/* sonos player */
+.sonos-player .position {
+	border-color:#f6f6f6;
+}
+.sonos-player .position-inner {
+	background-color: #f6f6f6;
+}
+
+#login table {
+	width:310px;
+	margin-top:50px;
+}
+#login {
+	background-color:#0a0a0a;
+}
+#login td.label {
+	display:none;
+}
+
+#login input,
+#login .button .button-inner{
+	width:310px;
+	height:50px;
+	margin-bottom:5px;
+    -moz-border-radius:4px;
+    -webkit-border-radius:4px;
+    border-radius:4px;
+	font-size:24px;
+	font-weight:300;
+}
+#page-password .button, #login .button {
+	border-radius:4px;
+    -moz-border-radius:4px;
+    -webkit-border-radius:4px;
+	border:1px solid #f8f8f8 !important;
+	background-color:transparent;
+}
+#login .button .button-inner {
+	width:300px;
+	
+	line-height:50px;
+}
