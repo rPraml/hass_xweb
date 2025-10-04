@@ -267,11 +267,11 @@ class XWebApi():
         url = f"{self._host}/nxi/{await self._get_token()}/{urlSuffix}"
         
         try:
-            #async with aiohttp.ClientSession() as session:
-            #    async with session.get(url) as resp:
-            #        txt = await resp.text()
-            #        _LOGGER.info(f"Command {url} -> {txt}")
-            #        return txt
+            async with aiohttp.ClientSession() as session:
+                async with session.get(url) as resp:
+                    txt = await resp.text()
+                    _LOGGER.info(f"Command {url} -> {txt}")
+                    return txt
             _LOGGER.warn(f"Command URL {url} not implemented yet")
             return
         except Exception as e:
