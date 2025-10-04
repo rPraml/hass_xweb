@@ -41,7 +41,7 @@ class BlindDevice(XWebDevice):
                      
     def update(self, data):
         if "POS" in data:
-            self._set_position(float(data["POS"]["value"] or 0))
+            self._set_position(100 - float(data["POS"]["value"] or 0))
 
         super().update(data)
 
@@ -55,7 +55,7 @@ class BlindDevice(XWebDevice):
         await self._api._send_command(f"write/{self.uid}/STOP")
 
     async def async_send_position(self, position: float):
-        await self._api._send_command(f"write/{self.uid}/SETPOS?value={position}")
+        await self._api._send_command(f"write/{self.uid}/SETPOS?value={100 - position}")
 
 class ClimateDevice(XWebDevice):
     """Class for climate/heating devices"""
